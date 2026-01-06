@@ -1,0 +1,72 @@
+[
+  {
+    "date": "2024-01-15",
+    "destination_country": "USA",
+    "coffee_type": "Arabica",
+    "volume_kg": 15000,
+    "price_usd": 75000
+  },
+  {
+    "date": "2024-01-20",
+    "destination_country": "Germany",
+    "coffee_type": "Robusta",
+    "volume_kg": 10000,
+    "price_usd": 40000
+  },
+  {
+    "date": "2024-02-10",
+    "destination_country": "Japan",
+    "coffee_type": "Arabica",
+    "volume_kg": 20000,
+    "price_usd": 100000
+  },
+  {
+    "date": "2024-02-25",
+    "destination_country": "USA",
+    "coffee_type": "Robusta",
+    "volume_kg": 12000,
+    "price_usd": 48000
+  },
+  {
+    "date": "2024-03-05",
+    "destination_country": "Canada",
+    "coffee_type": "Arabica",
+    "volume_kg": 18000,
+    "price_usd": 90000
+  },
+  {
+    "date": "2024-03-18",
+    "destination_country": "Germany",
+    "coffee_type": "Arabica",
+    "volume_kg": 16000,
+    "price_usd": 80000
+  },
+  {
+    "date": "2024-04-01",
+    "destination_country": "USA",
+    "coffee_type": "Arabica",
+    "volume_kg": 22000,
+    "price_usd": 110000
+  },
+  {
+    "date": "2024-04-10",
+    "destination_country": "Japan",
+    "coffee_type": "Robusta",
+    "volume_kg": 9000,
+    "price_usd": 36000
+  },
+  {
+    "date": "2024-05-02",
+    "destination_country": "Germany",
+    "coffee_type": "Arabica",
+    "volume_kg": 17000,
+    "price_usd": 85000
+  },
+  {
+    "date": "2024-05-15",
+    "destination_country": "Canada",
+    "coffee_type": "Robusta",
+    "volume_kg": 11000,
+    "price_usd": 44000
+  }
+]
